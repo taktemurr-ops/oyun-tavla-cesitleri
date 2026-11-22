@@ -3,9 +3,9 @@ import 'package:oyun_tavla_cesitleri/oyun_tavla_cesitleri.dart';
 import 'package:studio_core/core/level_plan.dart';
 
 void main() {
-  test('5 çeşit, kimlikler benzersiz, 33 dil', () {
-    expect(tavlaCesitConfigs.length, 5);
-    expect(tavlaCesitConfigs.map((c) => c.gameId).toSet().length, 5);
+  test('6 çeşit, kimlikler benzersiz, 33 dil', () {
+    expect(tavlaCesitConfigs.length, 6);
+    expect(tavlaCesitConfigs.map((c) => c.gameId).toSet().length, 6);
     expect(tavlaCesitGroup.title.length, 33);
     expect(tavlaCesitGroup.tagline.length, 33);
     for (final c in tavlaCesitConfigs) {
